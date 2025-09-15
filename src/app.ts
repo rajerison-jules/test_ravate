@@ -1,13 +1,10 @@
 import fastify, { FastifyInstance } from "fastify";
-import itemRoutes from "./routes/item.routes";
+import meetingRoutes from "./routes/meeting.routes";
 
 const BuildApp = (): FastifyInstance => {
   const app = fastify({ logger: true });
 
-  app.register(itemRoutes, { prefix: "/api/items" });
-  app.get("/health", async (request, reply) => {
-    return { status: "ok" };
-  });
+  app.register(meetingRoutes, { prefix: "/api/meeting" });
 
   return app;
 };
