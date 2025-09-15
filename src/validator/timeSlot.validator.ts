@@ -1,4 +1,4 @@
-const meetingRequestSchema = {
+export const meetingRequestSchema = {
   type: "object",
   required: ["durationRequestedInMn", "participants"],
   properties: {
@@ -40,7 +40,7 @@ const meetingRequestSchema = {
     },
   },
 };
-const meetingResponseSchema = {
+export const meetingResponseSchema = {
   type: "array",
   items: {
     type: "object",

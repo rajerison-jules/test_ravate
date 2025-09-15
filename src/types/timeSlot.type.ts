@@ -35,3 +35,18 @@ interface MeetingSlot {
   end: string;
   attendees: string[];
 }
+
+interface Availability {
+  start: string;
+  end: string;
+}
+
+interface Participant {
+  name: string;
+  availability: Availability[];
+}
+
+interface FindMeetingSlotsRequest {
+  durationRequestedInMn: number;
+  participants: Participant[];
+}
